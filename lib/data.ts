@@ -137,6 +137,28 @@ export const experience: ExperienceItem[] = [
 export const projects: Project[] = [
   {
     id: 1,
+    name: "HamrahStu Finance",
+    tagline: "Multi-Currency Financial Management Platform",
+    abstract:
+      "Comprehensive multi-currency (TRY & USD) financial management platform with a synchronized central ledger, Jalali calendar support, and atomic backup workflows.",
+    description:
+      "A full-stack financial management platform designed for tracking cash flow, investments, receivables, university scholarships, and withdrawals across TRY and USD accounts. Built with Next.js, TypeScript, and Supabase, it delivers a Persian RTL interface with Jalali date support and interactive analytics backed by a relational PostgreSQL database with strict Row Level Security. Implemented atomic database snapshot backups via PostgreSQL RPCs and an automated GitHub Actions heartbeat workflow for continuous availability.",
+    techStack: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    features: [
+      "Centralized multi-currency ledger (TRY & USD) with automated trigger-based syncing",
+      "Modular tracking for investments, stocked investments, receivables, scholarships, and withdrawals",
+      "Persian (RTL) interface with Jalali calendar support and interactive analytics",
+      "Hardened authentication, Server Actions, and strict PostgreSQL Row Level Security",
+      "Atomic database snapshot backup and restore system",
+      "Automated GitHub Actions scheduled heartbeat workflow",
+    ],
+    image: "/projects/hamrahstu-finance.jpg",
+    github: null,
+    live: "https://hdedufinance.netlify.app/",
+    category: "Real Product",
+  },
+  {
+    id: 2,
     name: "HairTherapist",
     tagline: "Hair Care & Appointment Management Platform",
     abstract:
@@ -158,7 +180,7 @@ export const projects: Project[] = [
     category: "Real Product",
   },
   {
-    id: 2,
+    id: 3,
     name: "HamrahStu",
     tagline: "Education & University Data Platform",
     abstract:
@@ -179,7 +201,7 @@ export const projects: Project[] = [
     category: "Real Product",
   },
   {
-    id: 3,
+    id: 4,
     name: "Arzino",
     tagline: "Financial Data Platform",
     abstract:
@@ -200,7 +222,7 @@ export const projects: Project[] = [
     category: "Real Product",
   },
   {
-    id: 4,
+    id: 5,
     name: "AltikService",
     tagline: "Service & Business Management System",
     abstract:
@@ -221,7 +243,7 @@ export const projects: Project[] = [
     category: "Real Product",
   },
   {
-    id: 5,
+    id: 6,
     name: "NexaCRM",
     tagline: "Full-Stack CRM Application",
     abstract:
