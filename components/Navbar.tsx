@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 interface NavLink {
   href: string;
@@ -46,10 +47,17 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, "#home")}
-          className="text-text-primary font-semibold text-lg tracking-tight hover:text-accent transition-colors"
+          className="inline-flex items-center hover:opacity-85 transition-opacity"
           aria-label="Alireza Sadeghi – Back to top"
         >
-          AS<span className="text-accent">.</span>
+          <Image
+            src="/logo.png"
+            alt="Alireza Sadeghi logo"
+            width={72}
+            height={28}
+            className="h-7 w-auto"
+            priority
+          />
         </a>
 
         {/* Desktop nav */}

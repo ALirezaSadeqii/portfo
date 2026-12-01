@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { personal } from "../lib/data";
 
 const navLinks = [
@@ -55,10 +56,16 @@ export default function Footer() {
             <a
               href="#home"
               onClick={(e) => handleNavClick(e, "#home")}
-              className="text-text-primary font-semibold text-xl hover:text-accent transition-colors"
+              className="inline-flex items-center hover:opacity-85 transition-opacity"
               aria-label="Back to top"
             >
-              AS<span className="text-accent">.</span>
+              <Image
+                src="/logo.png"
+                alt="Alireza Sadeghi logo"
+                width={82}
+                height={32}
+                className="h-8 w-auto"
+              />
             </a>
             <p className="text-sm text-text-secondary mt-3 leading-relaxed" style={{ maxWidth: "240px" }}>
               Full-Stack Web Developer building modern applications across frontend, backend, APIs, and databases.
